@@ -115,7 +115,7 @@ dashboard's `data/` folder before launching:
 ## Project Team
 
 BU702: Data Driven Marketing, Group Project Bonus Assignment 
+#
 Lazaridis School of Business and Economics, Wilfrid Laurier University
-Sydney Benninger 
-Wes Bercowski
-Abigail Tossios
+#
+Sydney Benninger, Wes Bercowski, Abigail Tossios
