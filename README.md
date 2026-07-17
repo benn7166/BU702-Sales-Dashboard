@@ -18,13 +18,13 @@ requiring a static report read-through.
 
 ## Main Functions
 
-- **Historical Trends** — explore sales and any economic indicator over time,
+- **Historical Trends**: explore sales and any economic indicator over time,
   with the COVID-19 disruption period highlighted
-- **Model Comparison** — filter and sort all tested models by type and
+- **Model Comparison**: filter and sort all tested models by type and
   accuracy
-- **Forecast** — view the 4-month forward forecast against recent sales
+- **Forecast**: view the 4-month forward forecast against recent sales
   history, with adjustable history window
-- **MAPE by Grain** — the core mitigation finding: why monthly MAPE misses
+- **MAPE by Grain**: the core mitigation finding: why monthly MAPE misses
   10% but annual MAPE clears it
 
 ## Dataset Overview
@@ -58,8 +58,8 @@ requiring a static report read-through.
 ## Technical Setup
 
 ### Requirements
-- R (version 4.0 or later)
-- RStudio (recommended, not required)
+- R 
+- RStudio 
 - Internet connection on first run (to install R packages automatically)
 
 ### Folder Structure
@@ -77,15 +77,15 @@ BDMA-Sales-Dashboard/
 
 ### Running the Dashboard
 
-**Option 1 — One-click (Mac):**
+**Option 1: One-click (Mac):**
 Double-click `launch_dashboard.command`. If macOS blocks it as an
-unidentified developer, right-click the file → Open, then confirm.
+unidentified developer, use option 2.
 
-**Option 2 — From RStudio:**
+**Option 2: From RStudio:**
 Open `app.R` in RStudio and click the **Run App** button in the top-right
 of the script pane.
 
-**Option 3 — From the R console:**
+**Option 3: From the R console:**
 ```r
 setwd("path/to/BDMA-Sales-Dashboard")
 shiny::runApp(".", launch.browser = TRUE)
@@ -109,11 +109,13 @@ dashboard's `data/` folder before launching:
 |---|---|
 | "Missing data files" warning on launch | Confirm all four CSVs listed above are present in `data/` with those exact filenames |
 | Packages fail to install | Check your internet connection; packages install automatically on first run |
-| `launch_dashboard.command` won't open (Mac security warning) | Right-click the file → Open → Open anyway |
-| Blank plots | Confirm CSV column names match exactly what's listed in the Dataset Overview table above — a renamed column will cause a plot to silently fail |
-| Port already in use | Close other running Shiny apps, or restart R |
+| `launch_dashboard.command` won't open (Mac security warning) | Right-click the file → Open → Open anyway or use option 2 |
+| Blank plots | Confirm CSV column names match exactly what's listed in the Dataset Overview table above, a renamed column will cause a plot to silently fail |
 
 ## Project Team
 
-BU702: Data Driven Marketing — Group Project
+BU702: Data Driven Marketing, Group Project Bonus Assignment 
 Lazaridis School of Business and Economics, Wilfrid Laurier University
+Sydney Benninger 
+Wes Bercowski
+Abigail Tossios
