@@ -1,0 +1,10 @@
+Model,Type,MAPE_train,MAPE_test
+Gradient boosting (MAE loss),Supervised,10.922,26.402
+Ridge regression,Supervised,32.35,28.205
+Ridge regression (log target),Supervised,28.742,28.245
+Random forest (log target),Supervised,11.206,28.561
+Random forest,Supervised,13.038,29.356
+Gradient boosting,Supervised,4.717,29.914
+Naive: last month (lag 1),Baseline,31.208,30.122
+XGBoost (early stopping),Supervised,7.671,30.312
+Naive: same month last year (lag 12),Baseline,67.853,36.22
